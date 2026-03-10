@@ -7,7 +7,7 @@ The portfolio is optimized for desktop, tablet, and mobile devices, ensuring a s
 
 🚀 Live Demo
 
-https://your-portfolio-link.com
+https://faizan-nadeem.netlify.app
 
 ✨ Features
 
