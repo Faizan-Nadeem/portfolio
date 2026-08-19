@@ -737,6 +737,12 @@ main {
   transition: var(--transition-1);
 }
 
+.clients-item img.client-logo-secondary {
+  height: 100px;
+  object-fit: contain;
+  object-position: center;
+}
+
 .clients-item img:hover { filter: grayscale(0); }
 
 
